@@ -103,7 +103,9 @@ body {
 
 .box-body {
     display: flex;
-    gap: 50px;   
+    justify-content: space-evenly;
+    gap: 50px;
+    width: 750px;   
 }
 
 .box-content {
@@ -137,4 +139,22 @@ body {
     flex-wrap: wrap;
     background-color: #E5E7EB;
     min-height: 520px;
+}
+
+.quote {
+    width: 750px;
+    display: flex;
+    flex-direction: column;
+}
+
+.quote-content {
+    font-size: 36px;
+    font-weight: 300;
+    color: #1F2937;
+}
+
+.quote-author {
+    text-align: end;
+    font-size: 25px;
+    font-weight: 900;
 }
